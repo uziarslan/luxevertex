@@ -1,1 +1,3 @@
+/api/contact /.netlify/functions/contact 200
+/api/order /.netlify/functions/order 200
 /* /index.html 200
